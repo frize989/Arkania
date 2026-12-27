@@ -16,7 +16,7 @@ header{position:sticky;top:0;z-index:10;background:#171b17;border-bottom:1px sol
 .menu-toggle{display:none}
 main.wrap{padding:28px 0 64px}
 .hero{margin:0 0 22px;padding:46px 48px 42px;background:#202720;border:1px solid #3b483a;border-left:4px solid #8b956c}
-.flag-art{display:none}
+.flag-art{display:block;width:min(100%,360px);height:auto;aspect-ratio:1290/758;object-fit:cover;margin:0 0 22px;border:1px solid #59614d}
 .kicker{margin:0 0 12px;color:#b8a16a;font-size:10px;font-weight:bold;letter-spacing:2px}
 .hero h1{max-width:760px;margin:0;color:#f0eee6;font:bold clamp(34px,5vw,54px)/1.12 Georgia,'Times New Roman',serif;letter-spacing:-1.2px}
 .motto{display:none}
@@ -48,5 +48,5 @@ main.wrap{padding:28px 0 64px}
 footer{padding:24px 0;border-top:1px solid var(--line);background:#141714;color:#969f93;text-align:center;font-size:11px}
 footer b{color:#d7c28c;letter-spacing:1px}
 @media(max-width:1000px){.head{gap:12px}.nav a{padding:8px 7px;font-size:11px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){html{scroll-padding-top:75px}.wrap{width:calc(100% - 28px)}.head{min-height:64px;flex-wrap:wrap;padding:8px 0}.emblem{width:31px;height:31px}.menu-toggle{display:block;margin-left:auto;padding:6px 10px;border:1px solid #596451;background:#242c24;color:#e4d4a9;font-size:18px}.nav{display:none;order:3;width:100%;padding:0 0 9px;justify-content:flex-start}.nav.open{display:flex}.nav a{flex:1 1 30%;text-align:center;background:#202720;border:1px solid #384238}.hero{padding:32px 22px}.hero h1{font-size:clamp(31px,8vw,42px)}.hero-note{font-size:13px}.panel{padding:20px 16px;margin:14px 0}.panel h2{font-size:20px}.grid{grid-template-columns:1fr;gap:8px}.tile{padding:15px}.law summary{font-size:12px}.section-lead{font-size:12px}}
+@media(max-width:700px){html{scroll-padding-top:75px}.wrap{width:calc(100% - 28px)}.head{min-height:64px;flex-wrap:wrap;padding:8px 0}.emblem{width:31px;height:31px}.menu-toggle{display:block;margin-left:auto;padding:6px 10px;border:1px solid #596451;background:#242c24;color:#e4d4a9;font-size:18px}.nav{display:none;order:3;width:100%;padding:0 0 9px;justify-content:flex-start}.nav.open{display:flex}.nav a{flex:1 1 30%;text-align:center;background:#202720;border:1px solid #384238}.hero{padding:32px 22px}.flag-art{width:min(100%,300px);margin-bottom:18px}.hero h1{font-size:clamp(31px,8vw,42px)}.hero-note{font-size:13px}.panel{padding:20px 16px;margin:14px 0}.panel h2{font-size:20px}.grid{grid-template-columns:1fr;gap:8px}.tile{padding:15px}.law summary{font-size:12px}.section-lead{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
