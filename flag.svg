@@ -1,6 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 758" role="img" aria-label="Флаг Аркании">
-<rect width="1290" height="758" fill="#e4ba50"/>
-<path d="M0 0H1290V177C1240 180 1218 227 1164 225C1108 223 1090 179 1025 178C960 177 929 226 866 225C802 224 773 178 708 177C644 176 610 224 548 225C484 226 456 178 390 177C324 176 290 232 225 232C160 232 126 185 66 186C39 186 18 193 0 202Z" fill="#b23b2e"/>
-<path d="M0 553C61 530 103 543 154 566C205 589 249 598 303 577C355 557 394 538 449 544C506 550 542 584 598 584C656 584 700 545 759 544C817 543 855 578 909 588C965 599 1005 580 1057 559C1111 537 1152 540 1202 552C1238 560 1267 561 1290 557V758H0Z" fill="#3d5e87"/>
-<circle cx="645" cy="388" r="193" fill="#f8f1d6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 432" shape-rendering="crispEdges" role="img" aria-label="Государственный флаг Аркании">
+<rect width="768" height="432" fill="#17151f"/>
+<!-- vertical burgundy ribbon and ivory edges -->
+<rect x="326" y="0" width="12" height="432" fill="#f4e8d0"/><rect x="338" y="0" width="92" height="432" fill="#790d16"/><rect x="430" y="0" width="12" height="432" fill="#f4e8d0"/>
+<!-- horizontal gold rails -->
+<rect x="0" y="158" width="768" height="10" fill="#ffc400"/><rect x="0" y="264" width="768" height="10" fill="#ffc400"/>
+<!-- horizontal burgundy frame -->
+<rect x="0" y="168" width="768" height="16" fill="#790d16"/><rect x="0" y="248" width="768" height="16" fill="#790d16"/>
+<!-- cream horizontal stripe with inward stepped tips -->
+<path fill="#f4e8d0" d="M0 184H252V196H264V208H274V224H264V236H252V248H0Z M768 184H516V196H504V208H494V224H504V236H516V248H768Z"/>
+<!-- central gear: simple pixel silhouette and square hollow -->
+<path fill="#f4e8d0" d="M350 105H418V131H454V143H458V169H438V184H450V200H484V232H450V248H438V264H454V289H418V326H350V300H314V289H310V264H330V248H318V232H284V200H318V184H330V169H310V143H314V131H350Z"/>
+<rect x="350" y="168" width="68" height="80" fill="#790d16"/>
 </svg>
